@@ -7,8 +7,7 @@ Adds new strings on-the-fly when first used in your app.
 No extra parsing needed.
 
 [![Linux/OSX Build][travis-image]][travis-url]
-[![Windows Build][appveyor-image]][appveyor-url]
-[![NPM version][npm-image]][npm-url]
+[![Windows Build][appveyor-image]][appveyor-url] <!--[![NPM version][npm-image]][npm-url]-->
 [![Dependency Status][dependency-image]][dependency-url]
 [![Test Coverage][coveralls-image]][coveralls-url]
 [![Known Vulnerabilities][snyk-image]][snyk-url]
