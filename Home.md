@@ -4,6 +4,8 @@
 [![Windows Build][appveyor-image]][appveyor-url] <!--[![NPM version][npm-image]][npm-url]-->
 [![Test Coverage][coveralls-image]][coveralls-url]
 [![Known Vulnerabilities][snyk-image]][snyk-url]
+[![Maintainability](https://api.codeclimate.com/v1/badges/a162a14bba405cd822d7/maintainability)](https://codeclimate.com/github/Spown/i18n-node/maintainability)
+[![Test Coverage](https://api.codeclimate.com/v1/badges/a162a14bba405cd822d7/test_coverage)](https://codeclimate.com/github/Spown/i18n-node/test_coverage)
 
 [npm-image]: https://badge.fury.io/js/i18n.svg
 [npm-url]: https://www.npmjs.com/package/i18n
